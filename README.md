@@ -67,6 +67,7 @@ Credit
 Thanks all awesome authors for creating these awesome lists.  
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome)  
 - [All awesome list contributors](https://github.com/sindresorhus/awesome/graphs/contributors)  
+- [SpecStream](https://specstream.ai): Live web data engine providing fast web search, page extraction, and Deep Search.
 ![awesome](http://i.imgur.com/qcroMhk.gif)
 
 LICENSE
